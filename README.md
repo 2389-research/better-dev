@@ -57,3 +57,9 @@ They form a workflow: explore with test-kitchen, build with CSS/Firebase/speed-r
 - Real validation over false confidence (no mocks!)
 - Quality gates before every commit
 - Dark mode and accessibility by default
+
+---
+
+If better-dev leveled up your workflow, a ⭐ helps us know it's landing.
+
+Built by [2389](https://2389.ai) · Part of the [Claude Code plugin marketplace](https://github.com/2389-research/claude-plugins)
