@@ -5,6 +5,7 @@ Meta-plugin that bundles development practices for building quality applications
 ## Installation
 
 ```bash
+/plugin marketplace add 2389-research/claude-plugins
 /plugin install better-dev@2389-research
 ```
 
